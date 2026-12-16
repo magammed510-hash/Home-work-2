@@ -1,0 +1,235 @@
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+p {
+  margin: 2px 0 0;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.stats {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 160px;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: #999;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.primary {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.muted {
+  color: #888;
+  font-size: 13px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo {
+  display: flex;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.todo.done .title {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.todo input[type='checkbox'] {
+  margin-top: 4px;
+}
+
+.body {
+  flex: 1;
+}
+
+.title {
+  font-weight: 500;
+  color: #111;
+  cursor: pointer;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+.low { background: #52c41a; }
+.medium { background: #faad14; }
+.high { background: #ff4d4f; }
+
+.images {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.thumb button {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  padding: 0 5px;
+  font-size: 11px;
+  border-radius: 50%;
+  display: none;
+}
+
+.thumb:hover button {
+  display: block;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+.actions button,
+.actions label {
+  border: none;
+  background: none;
+  color: #888;
+  font-size: 13px;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.actions button:hover,
+.actions label:hover {
+  color: #111;
+}
+
+.actions .delete:hover {
+  color: #ff4d4f;
+}
+
+.center {
+  text-align: center;
+  padding: 20px;
+}
+
+.pagination {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.pagination .active {
+  background: #111;
+  color: #fff;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.modal .row {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.error {
+  color: #ff4d4f;
+  font-size: 13px;
+}
